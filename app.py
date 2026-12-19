@@ -16,7 +16,19 @@ GITHUB = "https://github.com/trupthi6"
 
 # ---------------- SIDEBAR ----------------
 with st.sidebar:
-    st.title("👩‍💻 About Me")
+    st.title("🎯 AI Interview Assistant")
+    st.caption("Launched by Thrupthi")
+    st.divider()
+
+    st.markdown("**📂 Pages**")
+    page = st.radio(
+        "Go to",
+        ["🎯 Interview Assistant", "📖 About Project", "👩‍💻 My Portfolio"],
+        label_visibility="collapsed",
+    )
+
+    st.divider()
+    st.markdown("**👩‍💻 About Me**")
     st.subheader(NAME)
     st.caption("Engineering Student | AI & ML Enthusiast")
 
@@ -35,18 +47,11 @@ with st.sidebar:
     st.divider()
     st.caption("Made by Thrupthi 💛")
 
-# ---------------- MAIN PAGE ----------------
-st.title("🎯 AI Interview Assistant")
-st.caption("Launched by Thrupthi")
-
-tab_app, tab_project, tab_portfolio = st.tabs(
-    ["🎯 Interview Assistant", "📖 About Project", "👩‍💻 My Portfolio"]
-)
-
 # =====================================================
-# TAB 1: THE APP
+# PAGE 1: THE APP
 # =====================================================
-with tab_app:
+if page == "🎯 Interview Assistant":
+    st.title("🎯 AI Interview Assistant")
     st.write("Pick a job role and difficulty, and get interview questions with answers.")
 
     role = st.selectbox(
@@ -85,9 +90,9 @@ with tab_app:
         st.write(response.choices[0].message.content)
 
 # =====================================================
-# TAB 2: ABOUT THIS PROJECT (only the AI Interview Assistant)
+# PAGE 2: ABOUT THIS PROJECT (only the AI Interview Assistant)
 # =====================================================
-with tab_project:
+elif page == "📖 About Project":
     st.header("📖 About This Project")
     st.write(
         "**AI Interview Assistant** is an LLM-based web app that generates frequently "
@@ -109,7 +114,7 @@ with tab_project:
 | Technology | Used for |
 |---|---|
 | 🐍 **Python** | Main programming language of the project |
-| 🎈 **Streamlit** | Building the web interface (dropdowns, slider, button, tabs, sidebar) |
+| 🎈 **Streamlit** | Building the web interface (dropdowns, slider, button, sidebar) |
 | ⚡ **Groq API** | Fast access to LLMs (Qwen, GPT-OSS) for generating answers |
 | 🐙 **GitHub** | Storing the code and version control |
 """)
@@ -132,9 +137,9 @@ with tab_project:
 """)
 
 # =====================================================
-# TAB 3: MY PORTFOLIO (as in resume + skill lab)
+# PAGE 3: MY PORTFOLIO (as in resume + skill lab)
 # =====================================================
-with tab_portfolio:
+elif page == "👩‍💻 My Portfolio":
     st.header(f"👩‍💻 {NAME}")
     st.caption(f"{DEPARTMENT} Student | Shridevi Institute of Engineering & Technology, Tumakuru")
 
