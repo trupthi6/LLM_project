@@ -1,7 +1,12 @@
 import streamlit as st
 from groq import Groq
 
-st.set_page_config(page_title="AI Interview Assistant", page_icon="🎯", layout="centered")
+st.set_page_config(
+    page_title="AI Interview Assistant",
+    page_icon="🎯",
+    layout="centered",
+    initial_sidebar_state="expanded",
+)
 
 # ---------------- YOUR DETAILS (edit here) ----------------
 NAME = "M Thrupthi"
@@ -28,7 +33,7 @@ with st.sidebar:
     st.markdown("`Python` `Streamlit` `Groq API` `GitHub`")
 
     st.divider()
-    st.caption("Made by Thrupthi 💙")
+    st.caption("Made by Thrupthi 💛")
 
 # ---------------- MAIN PAGE ----------------
 st.title("🎯 AI Interview Assistant")
@@ -80,7 +85,7 @@ with tab_app:
         st.write(response.choices[0].message.content)
 
 # =====================================================
-# TAB 2: ABOUT THE PROJECT
+# TAB 2: ABOUT THIS PROJECT (only the AI Interview Assistant)
 # =====================================================
 with tab_project:
     st.header("📖 About This Project")
@@ -92,98 +97,4 @@ with tab_project:
 
     st.subheader("⚙️ How it works")
     st.markdown("""
-1. The user selects a **job role**, **difficulty** and **number of questions**.
-2. The app builds a **prompt** from these choices.
-3. The prompt is sent to a **large language model** through the **Groq API**.
-4. The model replies with questions and answers.
-5. **Streamlit** shows the result on the page.
-""")
-
-    st.subheader("🧰 Technologies used")
-    st.markdown("""
-| Technology | Used for |
-|---|---|
-| 🐍 **Python** | Main programming language of the project |
-| 🎈 **Streamlit** | Building the web interface (dropdowns, slider, button, tabs) |
-| ⚡ **Groq API** | Fast access to LLMs (Qwen, GPT-OSS) for generating answers |
-| 🐙 **GitHub** | Storing the code and version control |
-| ☁️ **Streamlit Cloud** | Deploying the app online from GitHub, with the API key in secrets |
-""")
-
-    st.subheader("✨ Features")
-    st.markdown("""
-- 5 job roles: Python, ML, Data Analyst, Software Engineer, Network Engineer
-- 3 difficulty levels: Beginner, Intermediate, Advanced
-- Choose 1 to 10 questions
-- Choose between different LLM models
-- API key kept safe using `st.secrets`
-""")
-
-    st.subheader("📚 What I learned from this project")
-    st.markdown("""
-- Prompt engineering and using system and user messages
-- Calling an LLM API from Python
-- Building and deploying an app with Streamlit
-- Managing secrets and code on GitHub
-""")
-
-# =====================================================
-# TAB 3: MINI PORTFOLIO
-# =====================================================
-with tab_portfolio:
-    st.header(f"👩‍💻 {NAME}")
-    st.write(
-        "Aspiring AI/ML professional with hands-on experience in Python, data analysis "
-        "and building user-focused projects. Passionate about automation, data-driven "
-        "applications and solving real-world problems."
-    )
-
-    st.subheader("🎓 Education")
-    st.markdown(f"""
-- **B.E. in {DEPARTMENT}**: Shridevi Institute of Engineering & Technology, Tumakuru (2024 to 2028), SGPA {SGPA}
-- **Pre-University:** Deeksha Vedantu Campus, Bangalore (2022 to 2024), 92.72%
-- **School:** Warriors ICSE School, Challakere (2016 to 2022), 84.00%
-""")
-
-    st.subheader("💻 Technical skills")
-    st.markdown("""
-- **Languages:** Python, C++
-- **Web:** HTML, CSS, React, Next.js
-- **Tools and libraries:** Selenium, OpenCV, Beautiful Soup, Scrapy, GitHub Actions (learning), YAML, N8N
-- **Data and visualization:** Pandas, NumPy, Matplotlib, Seaborn, Power BI
-- **Concepts:** Machine Learning, NLP basics, OOP, CI/CD basics, data analysis
-""")
-
-    st.subheader("🧪 Skill Lab: what I learned")
-    st.write("In the skill lab I learned **AI, Machine Learning, Deep Learning, CNN and LLM**, and built these with hand-written code:")
-
-    with st.expander("📊 Machine Learning", expanded=True):
-        st.markdown("""
-**Linear Regression**
-- Car price prediction
-- Salary prediction
-- Loan prediction
-
-**Classification and analysis**
-- Diabetes analysis using Random Forest, Logistic Regression and Decision Tree
-""")
-    with st.expander("🧠 Deep Learning (CNN)"):
-        st.markdown("""
-- Brain tumor detection using CNN
-- Lung cancer detection using CNN
-""")
-    with st.expander("🤖 LLM project"):
-        st.markdown("""
-**AI Assistant for Interview** using Groq API and Streamlit (this app)
-""")
-
-    st.subheader("🏅 Certifications")
-    st.markdown("""
-- Python Basics: HackerRank
-- DSA using C++: Simplilearn
-- Python for Data Science: Udemy
-- AI Tools Workshop: BE10X
-""")
-
-    st.subheader("🌐 Languages")
-    st.write("English, Hindi, Kannada, Telugu")
+1. The user selects a **job role**, **difficulty** and **number of
