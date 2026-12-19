@@ -157,7 +157,7 @@ with tab_portfolio:
     st.subheader("🧪 Skill Lab: what I learned")
     st.write("In the skill lab I learned **AI, Machine Learning, Deep Learning, CNN and LLM**, and built these with hand-written code:")
 
-    with st.expander("📊 Machine Learning projects", expanded=True):
+    with st.expander("📊 Machine Learning", expanded=True):
         st.markdown("""
 **Linear Regression**
 - Car price prediction
@@ -167,35 +167,22 @@ with tab_portfolio:
 **Classification and analysis**
 - Diabetes analysis using Random Forest, Logistic Regression and Decision Tree
 """)
-    with st.expander("🧠 Deep Learning (CNN) projects"):
+    with st.expander("🧠 Deep Learning (CNN)"):
         st.markdown("""
 - Brain tumor detection using CNN
 - Lung cancer detection using CNN
 """)
     with st.expander("🤖 LLM project"):
         st.markdown("""
-- **AI Assistant for Interview** using Groq API and Streamlit (this app)
+**AI Assistant for Interview** using Groq API and Streamlit (this app)
 """)
 
-    st.subheader("🚀 Other projects")
-    with st.expander("HealAra: AI healthcare intelligence platform"):
-        st.write("MERN stack and AI/ML. Remote patient monitoring, vital tracking, health analytics, medication alerts and role-based access for patients, doctors and admins.")
-    with st.expander("AquaRoot: AI flood safety and emergency navigation"):
-        st.write("Python, AI/ML and geospatial algorithms. Uses satellite imagery, weather predictions and Dijkstra's algorithm for safer routing. Shortlisted at the college-level Smart India Hackathon selection.")
-    with st.expander("AI Study Pal: AI learning assistant"):
-        st.write("Python, NLP, APIs and Streamlit. Generates summaries, study plans and quizzes.")
-    with st.expander("Benchmark Platform: interactive AI dictionary"):
-        st.write("Next.js, React, Tailwind CSS, GSAP, Framer Motion and Three.js. Deployed on Vercel.")
-    with st.expander("Face detection, automation and web scraping"):
-        st.write("Real-time face detection with OpenCV, Selenium automation and a Google Form filler, data analysis with Pandas, and web scraping with BeautifulSoup and Scrapy.")
-
-    st.subheader("🏅 Certifications and achievements")
+    st.subheader("🏅 Certifications")
     st.markdown("""
 - Python Basics: HackerRank
 - DSA using C++: Simplilearn
 - Python for Data Science: Udemy
 - AI Tools Workshop: BE10X
-- Smart India Hackathon: AquaRoot shortlisted at college-level selection
 """)
 
     st.subheader("🌐 Languages")
